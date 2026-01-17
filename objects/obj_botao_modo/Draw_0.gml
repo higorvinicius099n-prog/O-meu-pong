@@ -1,0 +1,9 @@
+draw_self();
+draw_set_halign(1);
+draw_set_valign(1);
+if(global.modo){
+draw_text(x,y,"Multiplayer");
+}
+else{
+	draw_text(x,y,"Singleplayer");
+}

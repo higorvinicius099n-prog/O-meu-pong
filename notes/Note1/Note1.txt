@@ -1,0 +1,5 @@
+coisas que quero adicionar:
+tela de game over
+tela de you win
+som quando marca ponto
+som quando perde ponto

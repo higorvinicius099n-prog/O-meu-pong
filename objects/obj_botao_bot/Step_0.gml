@@ -1,0 +1,10 @@
+show_debug_message(global.spdbot)
+if(global.spdbot<=1.5){
+	image_blend=c_lime
+}
+if(global.spdbot==3){
+	image_blend=c_yellow;
+}
+if(global.spdbot==4.5){
+	image_blend=c_red
+}
